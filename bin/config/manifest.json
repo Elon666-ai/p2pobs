@@ -1,0 +1,53 @@
+{
+  "streaming_server_address": "publish.numericgame.ph",
+  "sampling_interval_sec": 2,
+  "cpu_warning_threshold_pct": 80,
+  "streams": [
+    {
+      "name": "gsp2w-fwv",
+      "profile": "gsp2w-fwv",
+      "enabled": true
+    },
+    {
+      "name": "gsp2w-fwh",
+      "profile": "gsp2w-fwh",
+      "enabled": true
+    },
+
+    {
+      "name": "gsp2w-fwv-hd4",
+      "profile": "1080p_h264_2mbps",
+      "enabled": true
+    },
+    {
+      "name": "gsp2w-fwv-sd4",
+      "profile": "720p_h264_1mbps",
+      "enabled": true
+    },
+    {
+      "name": "gsp2w-fwv-ld4",
+      "profile": "540p_h264_400kbps",
+      "enabled": true
+    },
+    {
+      "name": "gsp2w-fwv-hd5",
+      "profile": "1080p_hevc_1mbps",
+      "enabled": false
+    },
+    {
+      "name": "gsp2w-fwv-sd5",
+      "profile": "720p_hevc_400kbps",
+      "enabled": false
+    },
+    {
+      "name": "gsp2w-fwh-sd4",
+      "profile": "720p_h264_1mbps_h",
+      "enabled": false
+    },
+    {
+      "name": "gsp2w-audio",
+      "profile": "audio_64kbps",
+      "enabled": true
+    }
+  ]
+}

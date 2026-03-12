@@ -1,0 +1,1 @@
+{"type":"rtmp_custom","settings":{"server":"srt://212886.push.tlivecloud.com:9000?streamid=#!::h=212886.push.tlivecloud.com,r=live/gsp2w-fwv,txSecret=a8a0a48105d2e72c77e8a49580446591,txTime=6A1B8A56&latency=200000&pkt_size=1316","use_auth":false,"bwtest":false,"key":""}}

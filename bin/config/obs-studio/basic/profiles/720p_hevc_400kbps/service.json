@@ -1,0 +1,1 @@
+{"type":"rtmp_custom","settings":{"server":"srt://publish.numericgame.ph:9000?streamid=#!::h=publish.numericgame.ph,r=live/gsp2w-fwv-sd5,txSecret=921bfe5de14b7b4a355dcfe5ef186311,txTime=6958B8D6&latency=200000&pkt_size=1316","use_auth":false,"bwtest":false,"key":"r=live/gsp2w-fwv-sd5,txSecret=921bfe5de14b7b4a355dcfe5ef186311,txTime=6958B8D6&latency=200000&pkt_size=1316"}}

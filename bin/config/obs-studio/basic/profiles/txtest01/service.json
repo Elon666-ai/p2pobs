@@ -1,0 +1,1 @@
+{"type":"rtmp_custom","settings":{"server":"srt://localhost:8890?streamid=publish:live/720p_h264_1mbps","use_auth":false,"bwtest":false,"key":""}}

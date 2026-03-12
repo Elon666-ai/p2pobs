@@ -1,0 +1,1 @@
+go build -o bin/obs-32.0.2/64bit/multi-obs-gui-launcher.exe cmd/gui/main.go
